@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Controllers",
+    "\\Data",
+    "\\DTOs",
+    "\\Helpers",
+    "\\Migrations",
+    "\\Models",
+    "\\Properties",
+    "\\Repositories",
+    "\\Services"
+  ],
+  "SelectedNode": "\\Controllers\\LeadsController.cs",
+  "PreviewInSolutionExplorer": false
+}
